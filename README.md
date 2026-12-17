@@ -30,6 +30,7 @@ This repository preserves the working area for the Internet-Draft that became [R
 | [x13a/py-aegis](https://github.com/x13a/py-aegis)                                                                                   | Python            |
 | [pyaegis](https://github.com/jedisct1/pyaegis)                                                                                      | Python            |
 | [ericlagergren/aegis](https://github.com/ericlagergren/aegis)                                                                       | Go                |
+| [zxx/AEGIS](https://github.com/zxx/AEGIS)                                                                                           | Go                |
 | [samuel-lucas6/AEGIS.NET](https://github.com/samuel-lucas6/AEGIS.NET)                                                               | C#                |
 | [arc.crypto](https://github.com/archi-Doc/Arc.Crypto/tree/main/Arc.Crypto/Encryption/Aegis)                                         | C#                |
 | [aegis-128L](https://github.com/Sayem98/aegis-128L)                                                                                 | JavaScript        |
